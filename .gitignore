@@ -1,0 +1,23 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Excel temporary files
+~$*.xlsx
+*.tmp
+*.bak
+
+# Python cache (in case you add python later)
+__pycache__/
+*.pyc
+
+# Node / frontend (if added later)
+node_modules/
+dist/
+
+# VSCode
+.vscode/
